@@ -1,0 +1,15 @@
+[project]
+name = "capitulo-09"
+version = "0.1.0"
+description = "Produção com LangChain: tracing, escalabilidade, segurança e deploy"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "langchain-text-splitters==0.3.8",
+    "langchain==0.3.26",
+    "langchain-core==0.3.69",
+    "langchain-google-genai==2.1.8",
+    "langgraph==1.0.1",
+    "langsmith==0.16.10",
+    "python-dotenv==1.1.1",
+]

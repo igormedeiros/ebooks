@@ -32,10 +32,12 @@ exemplos = [
     {"texto_origem": "Heddllo, world!", "idioma_destino": "Klingon"},
 ]
 
-# main
-__name__ = "__main__"
+def main():
+    for exemplo in exemplos:
+        print(f"Traduzindo '{exemplo['texto_origem']}' para {exemplo['idioma_destino']}...")
+        resultado = chain.invoke(exemplo)
+        print(f"Resultado: {resultado}\n")
 
-for exemplo in exemplos:
-    print(f"Traduzindo '{exemplo['texto_origem']}' para {exemplo['idioma_destino']}...")
-    resultado = chain.invoke(exemplo)
-    print(f"Resultado: {resultado}\n")
+
+if __name__ == "__main__":
+    main()

@@ -56,7 +56,7 @@ def execute_sql_query(query: str) -> str:
         return f"Erro ao executar a consulta SQL: {e}"
 
 # 3. Escolher o LLM que será o cérebro do nosso agente
-llm = ChatGoogleGenerativeAI(model="gemini-1.5-flash", temperature=0)
+llm = ChatGoogleGenerativeAI(model="gemini-2.5-flash", temperature=0)
 
 # 4. Definir as ferramentas que o agente pode usar
 tools = [execute_sql_query]

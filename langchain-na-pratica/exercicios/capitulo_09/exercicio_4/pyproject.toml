@@ -1,0 +1,7 @@
+[project]
+name = "exercicio-4"
+version = "0.1.0"
+description = "Bloqueio de PII antes de enviar a pergunta ao LLM"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []

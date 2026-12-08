@@ -36,7 +36,7 @@ def get_exchange_rate(base_currency: str, target_currency: str) -> str:
         return f"Erro ao obter a taxa de câmbio: {e}"
 
 # 2. Escolher o LLM que será o cérebro do nosso agente
-llm = ChatGoogleGenerativeAI(model="gemini-1.5-flash", temperature=0)
+llm = ChatGoogleGenerativeAI(model="gemini-2.5-flash", temperature=0)
 
 # 3. Definir as ferramentas que o agente pode usar
 tools = [get_exchange_rate]

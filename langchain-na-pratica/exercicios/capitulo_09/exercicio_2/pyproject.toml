@@ -1,0 +1,11 @@
+[project]
+name = "exercicio-2"
+version = "0.1.0"
+description = "Rate limiting com retentativa e backoff exponencial"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "langchain-core==0.3.69",
+    "langchain-google-genai==2.1.8",
+    "python-dotenv==1.1.1",
+]

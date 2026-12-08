@@ -5,9 +5,11 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
-    "langchain-chroma>=0.2.4",
-    "langchain-community>=0.3.27",
-    "langchain-google-genai>=2.1.8",
-    "markdown>=3.8.2",
-    "unstructured>=0.18.9",
+    "langchain-text-splitters==0.3.8",
+    "langchain-core==0.3.69",
+    "langchain-chroma==0.2.4",
+    "langchain-community==0.3.27",
+    "langchain-google-genai==2.1.8",
+    "markdown==3.11.4",
+    "unstructured==0.27.39",
 ]
