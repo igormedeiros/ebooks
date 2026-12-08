@@ -1,0 +1,7 @@
+langchain==1.5.2
+langchain-core==1.9.1
+langchain-chroma==1.2.0
+langchain-text-splitters==1.2.0
+langgraph==1.2.25
+chromadb==1.5.9
+numpy==2.5.5
